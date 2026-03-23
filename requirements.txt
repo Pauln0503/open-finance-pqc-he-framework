@@ -1,7 +1,7 @@
 fastapi==0.103.1
 uvicorn==0.23.2
 tenseal==0.3.14
-liboqs-python==0.8.0
+liboqs-python==0.14.1
 qiskit==0.44.1
 locust==2.16.1
 memory-profiler==0.61.0
