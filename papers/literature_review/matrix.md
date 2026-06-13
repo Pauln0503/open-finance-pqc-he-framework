@@ -14,3 +14,8 @@
 - Benchmark / Perf.: Có số liệu latency, overhead, key size không?
 - Thread Model: Có phân tích STRIDE, LINDDUN, hay mô hình tấn công không?
 - Vietnam / Sea: Có đề cập bối cảnh pháp lý Đông Nam Á không?
+
+## Điền bảng trên rồi điền xuống bảng dưới, bảng dưới là chính thức, bảng trên sẽ bị xóa sau khi hoàn thành.
+
+| Author(s) & Year | Title/Journal | Key Domain | Research Contributions |
+| :------------------------------------- | :------------------------------------ | :-------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------ |
