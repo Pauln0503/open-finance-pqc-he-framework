@@ -1,4 +1,4 @@
-"""Đánh giá mô hình được chọn so với thực tế (Mục 6.x): bảng 6.7, 6.8, 6.9 và hình dự báo trên MoneyData.
+"""Đánh giá mô hình được chọn so với thực tế : sai số tổng hợp và theo nhóm, ảnh hưởng của khoản bán nhà 3/2020, ví dụ tháng 6/2022 và hình dự báo trên MoneyData.
 
 Đọc models/alpha.json (do train.py tạo) và áp lên dữ liệu thô.
 

@@ -6,7 +6,7 @@ import pandas as pd
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA, MODELS, RESULTS, FIGURES = (ROOT / d for d in ["data", "models", "results", "figures"])
 CATS = ["IN_REG", "IN_OTH", "OUT_FIX", "OUT_VAR", "OUT_TRF"]
-UNIT = 1000.0          # mọi giá trị đổi sang đơn vị nghìn (Mục 5.2, bước 3)
+UNIT = 1000.0            # mọi giá trị đổi sang đơn vị nghìn
 L = 12                 # số tháng đầu vào
 TRAIN_END, TEST_START = pd.Period("1997-12", "M"), pd.Period("1998-01", "M")
 
@@ -38,7 +38,7 @@ def lags(X, k):
 
 
 def scale_of(X):
-    """c = (1/24) * tổng 60 giá trị của 12 tháng = nửa tổng thu + chi trung bình một tháng (công thức 5.1).
+    """c = (1/24) * tổng 60 giá trị của 12 tháng = nửa tổng thu + chi trung bình một tháng.
     Chặn dưới 0,05 (50 đơn vị tiền tệ) để tránh chia cho 0."""
     return np.maximum(X[:, :5 * L].sum(1) / (2 * L), 0.05)
 
@@ -68,7 +68,7 @@ def heads(Y):
 
 
 def metrics(Yt, Yp, c):
-    """nMAE (công thức 5.5) và WAPE (công thức 6.x) cho 3 chỉ tiêu tổng hợp và từng nhóm."""
+    """nMAE và WAPE cho 3 chỉ tiêu tổng hợp và từng nhóm."""
     r = {}
     ht, hp = heads(Yt), heads(Yp)
     pairs = [(h, ht[h], hp[h]) for h in ht] + [(CATS[k], Yt[:, k], Yp[:, k]) for k in range(5)]
@@ -97,7 +97,7 @@ def lad(A, b, lam=1e-2, iters=30, delta=1e-2):
 
 
 def fit_shared_filter(X, Y, c):
-    """Bộ lọc dùng chung (công thức 4.x và 5.2): xếp chồng 5 nhóm thành một bảng,
+    """Bộ lọc dùng chung: xếp chồng 5 nhóm thành một bảng,
     chia cả đầu vào lẫn đáp án cho c, rồi tìm MỘT bộ 12 hệ số alpha bằng LAD."""
     A = np.concatenate([lags(X, k) / c[:, None] for k in range(5)])
     b = np.concatenate([Y[:, k] / c for k in range(5)])

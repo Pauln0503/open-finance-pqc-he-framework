@@ -1,4 +1,4 @@
-"""Ước lượng mô hình được chọn (Mục 5.3) và xuất bộ hệ số alpha.
+"""Ước lượng mô hình được chọn và xuất bộ hệ số alpha.
 
 Ước lượng trên các mẫu có tháng mục tiêu <= 12/1997 của nhóm tài khoản huấn luyện + kiểm định Berka
 (66 869 mẫu). Bộ lọc không có siêu tham số, nên nhóm kiểm định được gộp vào.

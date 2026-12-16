@@ -21,5 +21,5 @@ for name, (url, md5) in FILES.items():
         print("tải", url)
         urllib.request.urlretrieve(url, p)
     got = hashlib.md5(p.read_bytes()).hexdigest()
-    status = "OK" if got == md5 else f"KHÁC MD5 (được {got}, cần {md5}) - kết quả có thể không khớp báo cáo"
+    status = "OK" if got == md5 else f"KHÁC MD5 (được {got}, cần {md5}) - kết quả có thể khác kết quả đã lưu trong results/"
     print(f"{name}: {status}")

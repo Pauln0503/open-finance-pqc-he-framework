@@ -1,4 +1,4 @@
-"""Tiền xử lý phía ngân hàng (dữ liệu rõ), Mục 5.2 của báo cáo.
+"""Tiền xử lý phía ngân hàng (dữ liệu rõ).
 
 Giao dịch thô -> tổng theo tháng của 5 nhóm cho mỗi tài khoản:
   IN_REG  thu đều đặn (lương, lương hưu)

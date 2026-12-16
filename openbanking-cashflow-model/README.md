@@ -1,6 +1,6 @@
 # Mô hình dự báo dòng tiền tháng tới cho Open Banking
 
-Mã nguồn đi kèm Chương 5 của báo cáo đồ án chuyên ngành *"Nghiên cứu và ứng dụng mã hóa đồng cấu dựa trên lưới trong chia sẻ dữ liệu an toàn lượng tử và bảo toàn quyền riêng tư trong Open Banking"* (HCMUT). Repo gồm:
+Mã nguồn đi kèm báo cáo đồ án chuyên ngành *"Nghiên cứu và ứng dụng mã hóa đồng cấu dựa trên lưới trong chia sẻ dữ liệu an toàn lượng tử và bảo toàn quyền riêng tư trong Open Banking"* (HCMUT). Repo gồm:
 
 - tiền xử lý dữ liệu giao dịch,
 - ước lượng mô hình,
@@ -32,15 +32,15 @@ pip install -r requirements.txt
 bash run_all.sh            # CPU, khoảng 1 phút; tự tải dữ liệu vào data/
 ```
 
-Chạy xong, bạn được đúng bộ hệ số ở trên và mọi số liệu trong Bảng 5.5, 5.6, 6.7, 6.8, 6.9 và Hình 6.2.1 của báo cáo. Kết quả đã chạy sẵn có trong [`results/`](results/) và [`figures/`](figures/).
+Chạy xong, bạn được đúng bộ hệ số ở trên cùng các kết quả đã lưu. Kết quả đã chạy sẵn có trong [`results/`](results/) và [`figures/`](figures/).
 
-| Tệp | Mục trong báo cáo | Đầu ra |
+| Tệp | Việc làm | Đầu ra |
 |---|---|---|
-| `scripts/download_data.py` | 5.1 | `data/berka_trans.asc`, `data/moneydata.csv` (có kiểm tra MD5) |
-| `src/prep.py` | 5.2: phân nhóm, cộng theo tháng | `data/*_monthly.parquet` |
-| `src/train.py` | 5.3: ước lượng hệ số | `models/alpha.json` |
-| `src/compare.py` | 5.4: so sánh và chọn mô hình; thử nghiệm ridge cá nhân ở 5.1 | `results/compare.json` |
-| `src/evaluate.py` | 6.x: đánh giá so với thực tế | `results/evaluation.json`, `figures/moneydata_forecast.pdf` |
+| `scripts/download_data.py` | tải dữ liệu | `data/berka_trans.asc`, `data/moneydata.csv` (có kiểm tra MD5) |
+| `src/prep.py` | phân nhóm, cộng theo tháng | `data/*_monthly.parquet` |
+| `src/train.py` | ước lượng hệ số | `models/alpha.json` |
+| `src/compare.py` | so sánh với các mô hình khác; thử ridge cá nhân trên MoneyData | `results/compare.json` |
+| `src/evaluate.py` | đánh giá so với thực tế, vẽ hình | `results/evaluation.json`, `figures/moneydata_forecast.pdf` |
 | `src/common.py` | tạo mẫu, chia dữ liệu, quy mô c, nMAE, WAPE, bộ giải LAD | |
 
 ## Kết quả chính (nMAE, càng nhỏ càng tốt)

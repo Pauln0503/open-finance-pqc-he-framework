@@ -1,11 +1,11 @@
-"""So sánh và chọn mô hình (Mục 5.4): bảng 5.5 (chi tiêu) và 5.6 (thu nhập).
+"""So sánh bộ lọc được chọn với các mô hình khác khi dự báo chi tiêu và thu nhập tháng tới.
 
 Mọi mô hình học trên nhóm tài khoản huấn luyện Berka (54 813 mẫu); nhóm kiểm định chỉ dùng để chọn
 hệ số phạt ridge. Kiểm tra trên năm 1998 của nhóm tài khoản kiểm tra (7 238 mẫu) và trên MoneyData (71 mẫu).
 Bộ lọc được chọn chỉ dùng 60 giá trị thu chi; các mô hình tuyến tính đầy đủ và phi tuyến nhận thêm số dư
 (đặc trưng thứ 61).
 
-Kèm theo: thử nghiệm ridge cá nhân trên MoneyData theo cửa sổ trượt về phía trước (Mục 5.1).
+Kèm theo: thử nghiệm ridge cá nhân trên MoneyData theo cửa sổ trượt về phía trước.
 
   python src/compare.py   ->  results/compare.json   (khoảng 3-5 phút trên CPU)
 """
