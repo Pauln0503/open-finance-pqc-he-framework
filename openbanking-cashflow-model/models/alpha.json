@@ -1,0 +1,43 @@
+{
+ "model": "y_k = sum_{j=1..12} alpha_j * x_{k,j}, dùng chung cho 5 nhóm, không hệ số tự do",
+ "alpha": [
+  0.130465,
+  0.088162,
+  0.080361,
+  0.07778,
+  0.146686,
+  0.230265,
+  0.106663,
+  0.007376,
+  -0.008848,
+  -0.037159,
+  -0.041207,
+  0.209747
+ ],
+ "alpha_index": [
+  "t-1",
+  "t-2",
+  "t-3",
+  "t-4",
+  "t-5",
+  "t-6",
+  "t-7",
+  "t-8",
+  "t-9",
+  "t-10",
+  "t-11",
+  "t-12"
+ ],
+ "sum_alpha": 0.99029,
+ "groups": [
+  "IN_REG",
+  "IN_OTH",
+  "OUT_FIX",
+  "OUT_VAR",
+  "OUT_TRF"
+ ],
+ "input_unit": "nghìn đơn vị tiền tệ (chia 1000)",
+ "loss": "LAD (IRLS, 30 vòng, lam=0.01, delta=0.01), trên dữ liệu chia cho c",
+ "n_samples": 66869,
+ "train_data": "Berka, tài khoản huấn luyện + kiểm định, tháng mục tiêu <= 1997-12"
+}
