@@ -1,0 +1,60 @@
+{
+  "transaction_count": 200,
+  "total_in_vnd": 209780000,
+  "total_out_vnd": 186790000,
+  "by_category": {
+    "TRANSFER": {
+      "count": 72,
+      "in_vnd": 118150000,
+      "out_vnd": 59300000
+    },
+    "PAYMENT": {
+      "count": 47,
+      "in_vnd": 0,
+      "out_vnd": 33750000
+    },
+    "CASH": {
+      "count": 13,
+      "in_vnd": 6000000,
+      "out_vnd": 14500000
+    },
+    "LOAN_PRINCIPAL": {
+      "count": 14,
+      "in_vnd": 49000000,
+      "out_vnd": 46000000
+    },
+    "TERM_DEPOSIT_PRINCIPAL": {
+      "count": 10,
+      "in_vnd": 32000000,
+      "out_vnd": 30000000
+    },
+    "INTEREST": {
+      "count": 17,
+      "in_vnd": 530000,
+      "out_vnd": 1460000
+    },
+    "FEE": {
+      "count": 14,
+      "in_vnd": 0,
+      "out_vnd": 280000
+    },
+    "OTHER": {
+      "count": 13,
+      "in_vnd": 4100000,
+      "out_vnd": 1500000
+    }
+  },
+  "by_bank": {
+    "BANK_A": {
+      "count": 70,
+      "in_vnd": 96550000,
+      "out_vnd": 44525000
+    },
+    "BANK_B": {
+      "count": 130,
+      "in_vnd": 113230000,
+      "out_vnd": 142265000
+    }
+  },
+  "net_flow_vnd": 22990000
+}

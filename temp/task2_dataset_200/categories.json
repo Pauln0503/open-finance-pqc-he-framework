@@ -1,0 +1,37 @@
+{
+  "schema_version": "category_v1",
+  "categories": [
+    {
+      "id": 0,
+      "code": "TRANSFER"
+    },
+    {
+      "id": 1,
+      "code": "PAYMENT"
+    },
+    {
+      "id": 2,
+      "code": "CASH"
+    },
+    {
+      "id": 3,
+      "code": "LOAN_PRINCIPAL"
+    },
+    {
+      "id": 4,
+      "code": "TERM_DEPOSIT_PRINCIPAL"
+    },
+    {
+      "id": 5,
+      "code": "INTEREST"
+    },
+    {
+      "id": 6,
+      "code": "FEE"
+    },
+    {
+      "id": 7,
+      "code": "OTHER"
+    }
+  ]
+}
