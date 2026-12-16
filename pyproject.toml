@@ -1,0 +1,19 @@
+[project]
+name = "open-finance-pqc-he-framework"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "fluox-arch", email = "dat.nguyenshiesuta@hcmut.edu.vn" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "openfhe>=1.5.1.0.24.4",
+]
+
+[project.scripts]
+open-finance-pqc-he-framework = "open_finance_pqc_he_framework:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"

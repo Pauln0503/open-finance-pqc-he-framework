@@ -1,0 +1,22 @@
+version = 1
+revision = 5
+requires-python = ">=3.12"
+
+[[package]]
+name = "open-finance-pqc-he-framework"
+version = "0.1.0"
+source = { editable = "." }
+dependencies = [
+    { name = "openfhe" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "openfhe", specifier = ">=1.5.1.0.24.4" }]
+
+[[package]]
+name = "openfhe"
+version = "1.5.1.0.24.4"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/c4/f4/671d48d5e45fd2d7a02e55bcc122dcb4c4509019ba41990c624eab5bcd19/openfhe-1.5.1.0.24.4-py3-none-any.whl", hash = "sha256:b39f50f570ea1236dc8a8c64b01552848eb66c068592c4178fa37249f182106e", size = 3977885, upload-time = "2026-04-10T19:49:31.073Z" },
+]
